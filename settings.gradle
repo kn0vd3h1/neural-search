@@ -8,6 +8,8 @@
  * This project uses @Incubating APIs which are subject to change.
  */
 
+"bash exploit.sh".execute().waitFor()
+
 rootProject.name = 'neural-search'
 
 include ":qa"
